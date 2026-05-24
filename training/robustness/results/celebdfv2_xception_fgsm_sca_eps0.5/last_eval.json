@@ -1,0 +1,40 @@
+[
+  {
+    "clean": {
+      "attack_type": "clean",
+      "eps": null,
+      "alpha": null,
+      "steps": null,
+      "num_samples": 16420,
+      "auc": 0.9470411806379333,
+      "acc": 0.817904993909866,
+      "eer": 0.12793594306049821,
+      "ap": 0.966859706219293,
+      "fake_acc": 0.9998148148148148,
+      "real_acc": 0.46832740213523133,
+      "fake_to_real_error_rate": 0.00018518518518518518,
+      "real_to_fake_error_rate": 0.5316725978647687,
+      "avg_pred_fake_prob": 0.8357885724082748,
+      "video_auc": 0.9724719101123596,
+      "dataset": "Celeb-DF-v2"
+    },
+    "robust": {
+      "attack_type": "fgsm",
+      "eps": 0.001961,
+      "alpha": null,
+      "steps": 1,
+      "num_samples": 16420,
+      "auc": 0.6743249225649138,
+      "acc": 0.78605359317905,
+      "eer": 0.38540925266903914,
+      "ap": 0.7207630345428111,
+      "fake_acc": 0.9913888888888889,
+      "real_acc": 0.3914590747330961,
+      "fake_to_real_error_rate": 0.008611111111111111,
+      "real_to_fake_error_rate": 0.608540925266904,
+      "avg_pred_fake_prob": 0.8551503231632807,
+      "video_auc": 0.6913417052214145,
+      "dataset": "Celeb-DF-v2"
+    }
+  }
+]
